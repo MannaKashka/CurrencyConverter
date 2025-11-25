@@ -91,6 +91,7 @@
 </template>
 
 <script setup>
+import axios from 'axios'
 import { ref, reactive, onMounted, computed, watch } from 'vue'
 import { fetchExchangeRates, demoRates } from './api/currencyApi'
 import CurrencyCard from './components/CurrencyCard.vue'
